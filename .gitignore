@@ -1,0 +1,42 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Build outputs
+dist/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+
+# Docker
+docker-data/
+mongo_data/
+
+# Typescript
+*.tsbuildinfo
+
+# Misc
+*.zip
